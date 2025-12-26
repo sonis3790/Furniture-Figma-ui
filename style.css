@@ -1,0 +1,587 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #fff;
+}
+
+/* Navbar */
+
+/* ================= NAVBAR ================= */
+.main {
+  width: 100%;
+  height: 70px;
+  padding: 0 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #fff;
+  border-bottom: 1px solid #eaeaea;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ---------- LOGO ---------- */
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo {
+  width: 40px;
+}
+
+.logo-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* ---------- NAV LINKS ---------- */
+.nav-list {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-list li {
+  list-style: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* ---------- ICONS ---------- */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 18px;
+  color: #000;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+  .main {
+    height: auto;
+    padding: 15px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .logo-box {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .nav-list {
+    width: 100%;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-list li {
+    font-size: 16px;
+  }
+}
+
+.hero {
+  width: 100%;
+  height: 100vh;
+  background-image: url("background1.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 80px;
+}
+
+.hero-card {
+  background-color: #fff3e3;
+  padding: 50px;
+  max-width: 520px;
+  border-radius: 8px;
+}
+
+.tag {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.hero-card h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #b88e2f;
+  margin-bottom: 20px;
+}
+
+.desc {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-card button {
+  background-color: #b88e2f;
+  color: #fff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.range {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+/* Heading */
+.range-header h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.range-header p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Cards */
+.range-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  width: 350px;
+}
+
+.card img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.products {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.products h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.product-card {
+  background: #f4f5f7;
+  position: relative;
+}
+
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  color: #fff;
+  font-size: 14px;
+  padding: 15px 10px;
+  border-radius: 50%;
+}
+
+.discount {
+  background: #e97171;
+}
+
+.new {
+  background: #2ec1ac;
+}
+
+.product-info {
+  padding: 15px;
+  text-align: left;
+}
+
+.product-info h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.product-info p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.price strong {
+  font-size: 16px;
+  color: #000;
+}
+
+.price span {
+  font-size: 14px;
+  color: #aaa;
+  text-decoration: line-through;
+  margin-left: 10px;
+}
+
+.show-more {
+  margin-top: 50px;
+  padding: 12px 40px;
+  border: 1px solid #b88e2f;
+  background: transparent;
+  color: #b88e2f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.rooms {
+  background: #fcf8f3;
+  padding: 80px 60px;
+  display: flex;
+  gap: 70px;
+  align-items: center;
+  position: relative;
+}
+
+/* LEFT TEXT */
+.rooms-text {
+  max-width: 360px;
+}
+
+.rooms-text h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.rooms-text p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.rooms-text button {
+  background: #b88e2f;
+  color: #fff;
+  border: none;
+  padding: 14px 34px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* RIGHT GALLERY */
+.rooms-gallery {
+  display: flex;
+  gap: 20px;
+}
+
+/* MAIN IMAGE CARD */
+.main-card {
+  width: 320px;
+  height: 430px;
+  position: relative;
+}
+
+.main-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CARD INFO */
+.card-info {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #fff;
+  padding: 15px 20px;
+  width: 230px;
+}
+
+.card-info span {
+  font-size: 14px;
+  color: #777;
+}
+
+.card-info h3 {
+  font-size: 20px;
+  margin-top: 6px;
+}
+
+/* ARROW */
+.arrow {
+  position: absolute;
+  right: -20px;
+  bottom: 0;
+  width: 40px;
+  height: 40px;
+  background: #b88e2f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SIDE IMAGES */
+.side-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.side-images img {
+  width: 270px;
+  height: 380px;
+  object-fit: cover;
+}
+
+.dots {
+  position: absolute;
+  bottom: 40px;
+  left: 55%;
+  display: flex;
+  gap: 10px;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  background: #ccc;
+  border-radius: 50%;
+}
+
+.dots span.active {
+  background: #b88e2f;
+}
+
+
+.gallery-box {
+  width: 100%;
+  padding: 60px 40px;
+  background: #fff;
+}
+
+/* Header */
+.gallery-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.gallery-header p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 6px;
+}
+
+.gallery-header h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Grid */
+.gallery-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: 160px;
+  gap: 20px;
+}
+
+/* Image wrapper */
+.gallery-grid div {
+  width: 100%;
+  height: 100%;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* GRID POSITIONS (YOUR FINAL STRUCTURE) */
+.g1 {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+}
+
+.g2 {
+  grid-column: 3 / 4;
+  grid-row: 1 / 3;
+}
+
+.g3 {
+  grid-column: 4 / 6;
+  grid-row: 1 / 2;
+}
+
+.g4 {
+  grid-column: 1 / 2;
+  grid-row: 2 / 4;
+}
+
+.g5 {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+}
+
+.g6 {
+  grid-column: 3 / 5;
+  grid-row: 3 / 4;
+}
+
+.g7 {
+  grid-column: 5 / 6;
+  grid-row: 2 / 4;
+}
+
+.g8 {
+  grid-column: 2 / 3;
+  grid-row: 3 / 4;
+}
+
+.g9 {
+  grid-column: 4 / 5;
+  grid-row: 2 / 3;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid > div {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
+
+.footer {
+  width: 100%;
+  padding: 60px 80px 30px;
+  background: #fff;
+  border-top: 1px solid #eee;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+/* Brand */
+.brand h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.brand p {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+}
+
+/* Columns */
+.footer-col h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #777;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #000;
+}
+
+/* Newsletter */
+.newsletter-box {
+  display: flex;
+  gap: 10px;
+}
+
+.newsletter-box input {
+  border: none;
+  border-bottom: 1px solid #000;
+  padding: 6px 0;
+  outline: none;
+  font-size: 14px;
+  width: 200px;
+}
+
+.newsletter-box button {
+  background: none;
+  border: none;
+  border-bottom: 1px solid #000;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Divider */
+.footer hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+/* Bottom */
+.footer-bottom {
+  font-size: 13px;
+  color: #000;
+}
